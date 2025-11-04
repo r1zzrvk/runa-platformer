@@ -1,0 +1,31 @@
+{
+  "name": "runa-platformer",
+  "version": "0.0.0",
+  "description": "",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "tsc && vite build",
+    "serve": "vite preview"
+  },
+  "repository": {},
+  "keywords": [
+    "excalibur",
+    "excaliburjs",
+    "vite",
+    "game-engine"
+  ],
+  "author": "",
+  "license": "",
+  "bugs": {},
+  "homepage": "",
+  "dependencies": {
+    "excalibur": "0.31.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "5.9.3",
+    "vite": "6.4.1"
+  }
+}
